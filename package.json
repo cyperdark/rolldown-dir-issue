@@ -1,0 +1,21 @@
+{
+  "name": "test",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun index.ts",
+    "build": "rolldown --config rolldown.config.ts",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "rolldown": "^1.0.3",
+    "rolldown-plugin-wasm": "^0.2.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "rosu-pp-js": "^4.0.1"
+  }
+}
